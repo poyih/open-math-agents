@@ -2186,7 +2186,7 @@ theorem h4_proof : OMA.R_Erdos1052_erdos_1052_R1_H2_R1_H1_R1_H2_R1_H2_R1_H1_R2_H
   have p37 : 37 ∈ P := mem_P_of_dvd (by decide) (by decide) (by decide) d37
   have p103 : 103 ∈ P := mem_P_of_dvd (by decide) (by decide) (by decide) d103
   have p127 : 127 ∈ P := mem_P_of_dvd (by decide) (by decide) (by decide) d127
-  have p367 : 367 ∈ P := mem_P_of_dvd (by decide) (by decide) (by decide) d367
+  have p367 : 367 ∈ P := mem_P_of_dvd (by norm_num) (by decide) (by decide) d367
   have hop0 : opens [79, 157, 313] = [] := by decide
   have hInv0 : Inv P [79, 157, 313] 3 2 1 false [79, 157, 313] [] (succProd [79, 157, 313]) ([79, 157, 313] : List ℕ).prod := by
     refine ⟨⟨fun x hx => ?_, by decide, rfl, rfl,
