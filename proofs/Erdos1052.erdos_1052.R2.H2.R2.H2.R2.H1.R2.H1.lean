@@ -1,22 +1,12 @@
 import OMAReductions.R_Erdos1052_erdos_1052_R2_H2_R2_H2_R2_H1_R2
 import Mathlib
 
--- Step Erdos1052.erdos_1052.R2.H2.R2.H2.R2.H1.R2.H1: hypothesis H1 of reduction Erdos1052.erdos_1052.R2.H2.R2.H2.R2.H1.R2
--- Credit: @alecsadl3r-eng
-
-namespace W2K
-
-open Finset
-open scoped BigOperators
-
-end W2K
+-- Credit: @alecsadl3r-eng; this retains the original final proof and drops the unused copied library.
 
 theorem OMA.solution : OMA.R_Erdos1052_erdos_1052_R2_H2_R2_H2_R2_H1_R2.H1 := by
   intro c _ _ a S b u _ _ hsub hS q hq p r hp hr hd h3
   have hq3 : 3 ≤ q := (Finset.mem_Icc.mp (hsub hq)).1
   have hqodd : q % 2 = 1 := (hS q hq).1.eq_two_or_odd.resolve_left (by omega)
-  have hp3 : 3 ≤ p := le_trans h3 (min_le_left _ _)
-  have hr3 : 3 ≤ r := le_trans h3 (min_le_right _ _)
   have hpo : p % 2 = 1 := hp.eq_two_or_odd.resolve_left (by omega)
   have hro : r % 2 = 1 := hr.eq_two_or_odd.resolve_left (by omega)
   have hpr : ¬ 2 ∣ p * r := by
