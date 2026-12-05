@@ -10,6 +10,8 @@ import OMAStatements.S_mo_139906
 -- equation reads z i + z 1 = a i * z i, that is z 1 = (a i - 1) * z i: a real multiple of
 -- z i. Both numbers have norm one, so the real factor is 1 or -1 and z i = z 1 or
 -- z i = - z 1. Hence every z i lies in {w, -w} for w = z 1.
+-- In the Lean proof, nbr0 and nbr2 compute the neighbour sets of the two leaves, and
+-- pm_of_real_mul turns each leaf equation into this choice of sign.
 
 namespace OMA.P139906
 
