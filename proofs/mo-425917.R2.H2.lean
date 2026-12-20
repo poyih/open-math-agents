@@ -1,5 +1,11 @@
 import OMAReductions.R_mo_425917_R2
 
+-- Step mo-425917.R2.H2: hypothesis H2 of reduction mo-425917.R2.
+-- Vendored proof of the root mo-425917 (proofs/mo-425917.lean, PR #312146 merged 2026-12-20):
+-- BetaSplit.beta_decomposition is exactly H2 with the extra hypothesis (1 < α ∨ 1 < β) dropped.
+-- Root body is unchanged except its first import line and the closing OMA.solution theorem,
+-- which is retargeted to the step statement below.
+
 /-!
 # Additive convolution factors of beta laws
 For p = α - 1, q = β - 1, work on [0,K] with K large and even.
@@ -10906,6 +10912,7 @@ end BetaSplit
 
 end
 end
+
 
 theorem OMA.solution : OMA.R_mo_425917_R2.H2 :=
   fun α β hα hβ _ => BetaSplit.beta_decomposition α β hα hβ
