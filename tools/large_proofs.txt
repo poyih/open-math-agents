@@ -30,3 +30,7 @@ oeis-a074766 2048   # wzwzwz9394 (#324562), single-file proof, 2046 KiB
 WrittenOnTheWallII.GraphConjecture189.conjecture189 2700   # ali-hamdan-007 (#34187), single-file proof, 2645 KiB
 Erdos1160.erdos_1160.variants.sum.R2.H3 1024   # BCTMM (#7063), single-file step proof, 791 KiB
 Arxiv.2001.02665.kotzig_conjecture_large.R1.H1.R1.H1 1024   # nickLayman (#134858), single-file step proof, 732 KiB
+Constant14.c14_upper_bound 2048   # poyih, single-file root proof, 1941 KiB, checker-verified
+Constant14.c14_upper_bound_improved 3072   # poyih, single-file root proof, 2968 KiB, checker-verified
+Constant14.c14_le_748 2048   # poyih, single-file root proof, 2022 KiB, checker-verified
+Constant14.c14_le_432 2048   # poyih, single-file root proof, 1944 KiB, checker-verified
