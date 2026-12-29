@@ -51,3 +51,4 @@ mo-48669-c2 2250
 mo-377580 2250
 wp-nagata-biran-conjecture 2950
 DirichletCharacter.simple_prop_lt 2400
+oeis-a308247 3550
