@@ -47,3 +47,5 @@ ABC.abc 3900
 mo-478297 2800
 erdos-1144 4096
 FlintCooksonHills.flint_hills_series_converges 4096
+mo-48669-c2 2250
+mo-377580 2250
