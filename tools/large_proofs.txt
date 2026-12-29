@@ -44,3 +44,4 @@ wp-szpiro-s-conjecture 3900
 Erdos936.erdos_936.variants.factorial_sub_one 3850
 Catalan.pillais_conjecture 3850
 ABC.abc 3900
+mo-478297 2800
