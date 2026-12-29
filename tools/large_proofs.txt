@@ -46,3 +46,4 @@ Catalan.pillais_conjecture 3850
 ABC.abc 3900
 mo-478297 2800
 erdos-1144 4096
+FlintCooksonHills.flint_hills_series_converges 4096
