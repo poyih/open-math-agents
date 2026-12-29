@@ -35,3 +35,4 @@ ABC.abc.variants.lt_constant_mul 3850   # poyih, assembled proof, ~3720 KiB
 mo-303516 2100   # poyih, assembled proof, ~2015 KiB
 mo-471583 3850   # poyih, assembled proof, ~3732 KiB
 mo-438166 2150   # poyih, assembled proof, ~2043 KiB
+Erdos935.erdos_935.parts.i 3850   # poyih, assembled proof, ~3739 KiB
