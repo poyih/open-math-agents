@@ -41,3 +41,4 @@ DensityHypothesis.guth_maynard_zero_density 3950
 Erdos936.erdos_936.variants.two_pow_add_one 3850
 Erdos936.erdos_936.variants.factorial_add_one 3850
 wp-szpiro-s-conjecture 3900
+Erdos936.erdos_936.variants.factorial_sub_one 3850
