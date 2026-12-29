@@ -37,3 +37,4 @@ mo-471583 3850   # poyih, assembled proof, ~3732 KiB
 mo-438166 2150   # poyih, assembled proof, ~2043 KiB
 Erdos935.erdos_935.parts.i 3850   # poyih, assembled proof, ~3739 KiB
 Erdos367.erdos_367.parts.i 3900
+DensityHypothesis.guth_maynard_zero_density 3950
