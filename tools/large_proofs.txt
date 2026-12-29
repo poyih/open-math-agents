@@ -53,3 +53,4 @@ wp-nagata-biran-conjecture 2950
 DirichletCharacter.simple_prop_lt 2400
 oeis-a308247 3550
 Green17.green_17.parts.ii 2600
+oeis-a262669 3450
