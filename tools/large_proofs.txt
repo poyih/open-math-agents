@@ -40,3 +40,4 @@ Erdos367.erdos_367.parts.i 3900
 DensityHypothesis.guth_maynard_zero_density 3950
 Erdos936.erdos_936.variants.two_pow_add_one 3850
 Erdos936.erdos_936.variants.factorial_add_one 3850
+wp-szpiro-s-conjecture 3900
