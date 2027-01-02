@@ -30,3 +30,10 @@ oeis-a074766 2048   # wzwzwz9394 (#324562), single-file proof, 2046 KiB
 WrittenOnTheWallII.GraphConjecture189.conjecture189 2700   # ali-hamdan-007 (#34187), single-file proof, 2645 KiB
 Erdos1160.erdos_1160.variants.sum.R2.H3 1024   # BCTMM (#7063), single-file step proof, 791 KiB
 Arxiv.2001.02665.kotzig_conjecture_large.R1.H1.R1.H1 1024   # nickLayman (#134858), single-file step proof, 732 KiB
+Erdos128.erdos_128.R2.H3.R5.H2.R1.H3.R1.H4.R1.H2.R1.H1.R1.H1 3700
+Erdos128.erdos_128.R2.H3.R5.H2.R1.H3.R1.H4.R1.H2.R1.H3.R1.H2 2900
+Erdos128.erdos_128.R2.H3.R5.H2.R1.H3.R1.H4.R2.H2.R1.H2 3700
+mo-29233 2200
+e-misr-ptas 3100
+mo-283228 3350
+mo-361723 3300
